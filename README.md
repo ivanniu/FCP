@@ -22,3 +22,19 @@ For a small synthetic-data smoke run, first replace
 ```bash
 bash run_minimal_synthetic.sh
 ```
+
+## Citation
+
+If you find this work helpful for your research, please cite our paper:
+
+```bibtex
+@misc{niu2026efficientscalingllmtraining,
+      title={Efficient Scaling of LLM Training with Flexible Context Parallelism}, 
+      author={Yifan Niu and Han Xiao and Dongyi Liu and Wei Zhou and Jia Li},
+      year={2026},
+      eprint={2602.21788},
+      archivePrefix={arXiv},
+      primaryClass={cs.DC},
+      url={https://arxiv.org/abs/2602.21788}, 
+}
+```
